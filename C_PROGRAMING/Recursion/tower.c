@@ -11,12 +11,5 @@ int main () {
     scanf("%d",&n);
     
     tower(n,'A','B','C');
-
-
-
-
-
-
-
     return 0;
 }

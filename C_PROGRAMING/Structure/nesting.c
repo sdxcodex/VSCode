@@ -4,7 +4,7 @@ int main () {
     {  int hp;
         int atteck;
         int speed;
-        char ch;       
+        char ch;    
     }pockemon;
     typedef struct  legend
     {

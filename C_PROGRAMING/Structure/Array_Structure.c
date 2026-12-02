@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
-typedef struct pokemon
-{  char name[50];
+typedef struct pokemon{ 
+   char name[50];
    int hp;
    int atteck;
    char tier;

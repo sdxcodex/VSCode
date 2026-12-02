@@ -6,7 +6,7 @@ int main () {
         float persentage;
         char cgpa[50];
         
-    }a;
+    };
     struct x s1;
     scanf("%d",&s1.marks);
     printf("%d",s1.marks);
@@ -16,12 +16,7 @@ int main () {
     printf("%s",s1.cgpa);
     strcpy(s1.cgpa,"atherv");
     printf("%d",s1.cgpa);
-    strcpy(s1.cgpa,"atherv");
-    // printf("%s",s1.cgpa);
-    pri
-
-
-
+    
 
 
 

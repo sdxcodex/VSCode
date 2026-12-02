@@ -3,7 +3,8 @@ void dec(int n){
     if(n==0) return ;
     printf("%d\n",n);
     dec(n-1);
-    return ;
+//     return ;
+    // } 
 }
 int main () {
     int n;

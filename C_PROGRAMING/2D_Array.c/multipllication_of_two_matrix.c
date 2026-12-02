@@ -33,7 +33,7 @@ int main () {
                     res[i][j]=0;
                 for(int k =0;k<n;k++){
                     
-                    res[i][k] += a[i][k]*b[k][j];
+                    res[i][j] += a[i][k]*b[k][j];
                 }
             }
         }

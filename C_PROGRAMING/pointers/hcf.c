@@ -21,14 +21,5 @@ int main () {
     scanf("%d",&b);
     int x = gcd(a,b);
     printf("the gcd of %d and %d is %d ",a,b,x);
-
-
-
-
-
-
-
-
-
     return 0;
 }

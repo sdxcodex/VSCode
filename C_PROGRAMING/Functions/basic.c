@@ -9,8 +9,8 @@
   }
 
   void india (){
-    printf("i");
-    return ;
+    printf(" i");
+    // return ;
   } 
   int main ()
  {  void austrelia ();

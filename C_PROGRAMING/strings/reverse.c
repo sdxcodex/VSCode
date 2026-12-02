@@ -11,10 +11,10 @@ int main () {
         i++;
     }
     printf("%d",size);
-    for(int i = 0,j=size-1;i<=j;i++,j--){
+    for(int i = 0;i<size/2;i++){
         char temp = str[i];
-        str[i] = str[j];
-        str[j] = temp;
+        str[i] = str[size-1-i];
+        str[size-1-i] = temp;
     }
     puts("the reverse sentence is : ");
     puts(str);
