@@ -1,7 +1,7 @@
 #include <iostream>
-using namespace std;
+int main () {
+    std :: cout << "shivraj" << "\n";
+    std :: cout << "shiv"; 
 
-int main() {
-    cout << "Hello, VS Code is working!" << endl;
     return 0;
 }
