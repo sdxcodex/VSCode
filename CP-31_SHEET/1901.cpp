@@ -5,22 +5,22 @@ int main () {
     cin >> t;
     while(t){
         int n,x;
-        cin >> n,x;
+        cin >> n >> x;
         int a[n];
         for(int i =0;i<n;i++){
             cin >> a[i];
         }
-        int max =0;
+        int M=a[0];
         for(int i = 0;i<n-1;i++){
-            if(a[i+1]-a[i]>max){
-                max = a[i+1] - a[i];
+            if(a[i+1]-a[i]>M){
+                M = a[i+1] - a[i];
             }
         }
-        if(max<2*(x-a[n-1])){
-            max = 2*(x-a[n-1]);
+        if(M<2*(x-a[n-1])){
+            M = 2*(x-a[n-1]);
         }
         t--;
-        cout << max << endl;
+        cout << M << endl;
     }   
     return 0;
 }
