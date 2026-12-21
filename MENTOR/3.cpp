@@ -26,7 +26,6 @@ int main() {
                 }
             }
         }
-
         sort(p.begin(), p.end());
 
         if (q.empty() && p == "isx") {
